@@ -8,7 +8,7 @@ import {
 } from "recharts";
 import { useState } from "react";
 import EmailModal from "./EmailModal";
-import { UseUserChart } from "../hooks/UseUserChart";
+import { useUserChart } from "../hooks/useUserChart";
 
 /**
  * Initial dummy call duration data
@@ -29,7 +29,7 @@ export default function CallDurationChart() {
   const [showEmailModal, setShowEmailModal] = useState(false);
 
   const { loadPrevious, saveValues } =
-    UseUserChart("call_duration");
+    useUserChart("call_duration");
 
   const updatePeakValue = () => {
     setData(prev =>

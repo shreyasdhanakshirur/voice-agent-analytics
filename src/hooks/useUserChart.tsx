@@ -4,7 +4,7 @@ import {
   saveUserChartValues
 } from "../helpers/chartHelpers";
 
-export function UseUserChart(chartName: string) {
+export function useUserChart(chartName: string) {
   const [previousValues, setPreviousValues] = useState<any>(null);
 
   const loadPrevious = async (email: string) => {
